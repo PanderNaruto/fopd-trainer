@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ru" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <title>Тренажёр ФОПД</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="topics.js"></script>
+  <script defer src="quiz.js"></script>
+  <script defer src="practice.js"></script>
+  <script defer src="diagrams.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#content">Перейти к содержимому</a>
+  <aside class="sidebar">
+    <a class="brand" href="#home" aria-label="ФОПД, обзор"><span id="brand-symbol" class="brand-symbol"></span><span>ФОПД<small>Тренажёр к зачёту</small></span></a>
+    <nav id="navigation" aria-label="Режимы тренажёра"></nav>
+    <div id="rail-progress" class="rail-progress"></div>
+  </aside>
+  <div class="workspace">
+    <header class="topbar">
+      <div id="breadcrumb" class="breadcrumb"></div>
+      <button id="theme" class="button subtle compact" type="button"></button>
+    </header>
+    <main id="content" tabindex="-1"></main>
+  </div>
+  <dialog id="confirmation" aria-labelledby="confirmation-title" aria-describedby="confirmation-copy">
+    <form method="dialog">
+      <h2 id="confirmation-title"></h2>
+      <p id="confirmation-copy"></p>
+      <div class="row end"><button class="button subtle" value="cancel" autofocus>Отмена</button><button id="confirmation-accept" class="button primary" value="accept"></button></div>
+    </form>
+  </dialog>
+  <noscript>Для работы тренажёра включи JavaScript в браузере.</noscript>
+</body>
+</html>
